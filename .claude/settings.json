@@ -1,6 +1,0 @@
-{
-  "permissions": {
-    "allow": ["Bash", "Edit", "Write", "Read", "Glob", "Grep", "Task", "TodoWrite", "WebFetch", "WebSearch"],
-    "defaultMode": "acceptEdits"
-  }
-}
