@@ -7,7 +7,7 @@ import { runBars, type OrderInput } from './vendor/makefun-bars.ts';
 const TRANCHES = 6;
 const GAP = 30;
 const STOP = 0.02;
-const COOLDOWN = 180;
+const COOLDOWN = 360;
 const WEIGHT = 0.24; // target share of starting equity per symbol, under the 50% cap
 
 type Sym = { n: number; start: number; peak: number; wait: number };
